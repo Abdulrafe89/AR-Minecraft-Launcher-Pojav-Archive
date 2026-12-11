@@ -596,4 +596,18 @@
     <string name="pref_clean_partfiles_subtitle">Clear partially downloaded game files. %.2f MB of space in use</string>
     <string name="clean_partfiles_wait">Clearing download cache…</string>
     <string name="warn_auth_type_missing">%s is not available, using local account</string>
+    <string name="ar_dashboard_eyebrow">AR MINECRAFT LAUNCHER</string>
+    <string name="ar_dashboard_title">Your world, on Android.</string>
+    <string name="ar_dashboard_subtitle">Minecraft Java Edition, powered by PojavLauncher.</string>
+    <string name="ar_dashboard_badge">JAVA EDITION  ·  MOBILE</string>
+    <string name="ar_dashboard_card_title">Set up your next session</string>
+    <string name="ar_dashboard_card_body">Choose a game profile below, then press Play. Sign in with Microsoft to launch online worlds.</string>
+    <string name="ar_dashboard_quick_access">QUICK ACCESS</string>
+    <string name="ar_action_discover">Explore</string>
+    <string name="ar_action_community">Pojav community</string>
+    <string name="ar_action_controls">Touch controls</string>
+    <string name="ar_action_install">Install JAR</string>
+    <string name="ar_action_logs">Share logs</string>
+    <string name="ar_action_files">Game files</string>
+    <string name="ar_action_profiles">Manage profiles</string>
 </resources>

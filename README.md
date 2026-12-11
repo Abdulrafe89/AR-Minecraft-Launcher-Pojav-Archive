@@ -6,7 +6,7 @@ This project is not affiliated with Mojang or Microsoft. Minecraft and Microsoft
 
 ## Source and status
 
-This repository is a fork of `TeamPojavLauncher/PojavLauncher`, branch `v3_openjdk`. AR branding changes include the Android application label, application ID, and vector launcher icon. The project inherits upstream engine capabilities and limitations; renderer and mod-loader support depends on the selected Minecraft version, device drivers, and upstream implementation. Consult the upstream [README](https://github.com/TeamPojavLauncher/PojavLauncher/blob/v3_openjdk/README.md) and [issue tracker](https://github.com/TeamPojavLauncher/PojavLauncher/issues) for current compatibility details.
+This repository is a fork of `TeamPojavLauncher/PojavLauncher`, branch `v3_openjdk`. AR-owned product work includes a custom dashboard layout, quick-access cards wired to the existing controls, profile, install, file, and launch actions, plus an AR application ID, label, palette, and vector icon. The project inherits upstream engine capabilities and limitations; renderer and mod-loader support depends on the selected Minecraft version, device drivers, and upstream implementation. Consult the upstream [README](https://github.com/TeamPojavLauncher/PojavLauncher/blob/v3_openjdk/README.md) and [issue tracker](https://github.com/TeamPojavLauncher/PojavLauncher/issues) for current compatibility details.
 
 ## Build on GitHub
 
