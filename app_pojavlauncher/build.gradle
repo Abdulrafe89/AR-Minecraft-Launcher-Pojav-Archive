@@ -115,7 +115,7 @@ android {
     }
 
     defaultConfig {
-        applicationId "net.kdt.pojavlaunch"
+        applicationId "com.abdulrafe89.arminecraftlauncher"
         minSdkVersion 23
         targetSdkVersion 36
         versionCode getDateSeconds()
@@ -145,10 +145,10 @@ android {
             shrinkResources false
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
             signingConfig signingConfigs.customDebug
-            resValue "string", "app_name", "PojavLauncher (Debug)"
-            resValue "string", "app_short_name", "PojavLauncher (Debug)"
-            resValue 'string', 'application_package', 'net.kdt.pojavlaunch.debug'
-            resValue 'string', 'storageProviderAuthorities', 'net.kdt.pojavlaunch.scoped.gamefolder.debug'
+            resValue "string", "app_name", "AR Minecraft Launcher (Debug)"
+            resValue "string", "app_short_name", "AR Minecraft Launcher"
+            resValue 'string', 'application_package', 'com.abdulrafe89.arminecraftlauncher.debug'
+            resValue 'string', 'storageProviderAuthorities', 'com.abdulrafe89.arminecraftlauncher.scoped.gamefolder.debug'
         }
         proguard {
             initWith debug
@@ -166,10 +166,10 @@ android {
             minifyEnabled false
             proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
             signingConfig signingConfigs.customRelease
-            resValue "string", "app_name", "PojavLauncher (Minecraft: Java Edition for Android)"
-            resValue "string", "app_short_name", "PojavLauncher"
-            resValue 'string', 'application_package', 'net.kdt.pojavlaunch'
-            resValue 'string', 'storageProviderAuthorities', 'net.kdt.pojavlaunch.scoped.gamefolder'
+            resValue "string", "app_name", "AR Minecraft Launcher"
+            resValue "string", "app_short_name", "AR Minecraft Launcher"
+            resValue 'string', 'application_package', 'com.abdulrafe89.arminecraftlauncher'
+            resValue 'string', 'storageProviderAuthorities', 'com.abdulrafe89.arminecraftlauncher.scoped.gamefolder'
         }
         gplay {
             initWith release
@@ -180,10 +180,10 @@ android {
             initWith release
             signingConfig signingConfigs.customDebug // WIP, changeme
             applicationIdSuffix '.pub'
-            resValue "string", "app_name", "PojavLauncher (Nightly)"
-            resValue "string", "app_short_name", "PojavLauncher (Nightly)"
-            resValue 'string', 'application_package', 'net.kdt.pojavlaunch.pub'
-            resValue 'string', 'storageProviderAuthorities', 'net.kdt.pojavlaunch.pub.scoped.gamefolder'
+            resValue "string", "app_name", "AR Minecraft Launcher (Nightly)"
+            resValue "string", "app_short_name", "AR Minecraft Launcher"
+            resValue 'string', 'application_package', 'com.abdulrafe89.arminecraftlauncher.pub'
+            resValue 'string', 'storageProviderAuthorities', 'com.abdulrafe89.arminecraftlauncher.pub.scoped.gamefolder'
             matchingFallbacks += List.of("release")
         }
     }
